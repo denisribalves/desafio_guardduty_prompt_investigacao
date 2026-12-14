@@ -1,1 +1,3 @@
-DIO-SPRAY-DEMO-INVALIDA
+# Senha única fictícia para demonstrar password spraying no laboratório isolado.
+# Não usar em sistemas reais.
+SprayDemo!DIO2026
