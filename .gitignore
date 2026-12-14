@@ -1,0 +1,28 @@
+# Segredos e credenciais locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials
+secrets*
+*.kdbx
+*.sqlite
+*.db
+
+# Logs e resultados potencialmente sensíveis
+*.log
+logs/
+results/
+reports/private/
+
+# Temporários
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
