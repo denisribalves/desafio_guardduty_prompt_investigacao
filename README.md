@@ -55,7 +55,7 @@ Teste apenas a conta fictícia criada para o laboratório e a wordlist sintétic
 medusa -h 192.168.56.102 -u labuser -P wordlists/senhas-demo.txt -M ftp -t 1 -f
 ~~~
 
-Substitua labuser somente pelo nome de uma conta descartável criada no alvo. A wordlist contém strings demonstrativas inválidas, não senhas reais.
+Substitua labuser somente pelo nome de uma conta descartável criada no alvo. A wordlist contém candidatas sintéticas de vários formatos (padrões de laboratório, variações alfanuméricas, símbolos e cadeias aleatórias). Não contém senhas reais nem listas de vazamentos.
 
 ## Cenário 2 — Formulário web / DVWA
 
@@ -96,7 +96,7 @@ medusa -h 192.168.56.102 -U wordlists/usuarios-lab.txt \
 
 Preencha docs/relatorio.md somente após executar os testes. Registre versões, IPs privados efetivamente usados, serviço, quantidade de tentativas, resultado e limitações. Não publique credenciais encontradas. Sanitize capturas de tela removendo cookies, tokens, senhas, chaves, nomes pessoais e dados identificáveis.
 
-## Mitigações
+## Wordlist de laboratório\n\n`wordlists/senhas-demo.txt` reúne candidatas sintéticas organizadas em formatos variados para exercitar a validação e a observabilidade no ambiente isolado. Os exemplos não representam um catálogo de senhas reais ou vazadas e não devem ser usados contra contas ou serviços reais.\n\n## Mitigações
 
 - Senhas únicas, longas e bloqueio de senhas comuns/comprometidas.
 - MFA resistente a phishing quando disponível.
@@ -120,7 +120,7 @@ Preencha docs/relatorio.md somente após executar os testes. Registre versões, 
 │   └── relatorio.md
 └── wordlists/
     ├── usuarios-lab.txt
-    ├── senhas-demo.txt
+    ├── senhas-demo.txt (candidatas sintéticas variadas)
     └── senha-unica-demo.txt
 ~~~
 
